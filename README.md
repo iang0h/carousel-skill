@@ -1,22 +1,64 @@
 # Carousel skill
 
-Make carousel posts: bold 1080x1350 slides for Instagram, X, LinkedIn or WhatsApp, with a first slide nobody scrolls past.
+- **A carousel, not a slide deck.** 1080x1350 slides for Instagram, X, LinkedIn or WhatsApp, one idea per slide, and a first slide nobody scrolls past.
+- **Copy first, then layout, then a check.** The skill writes the words from the brand's own material, builds one HTML file that renders every slide, and measures the rendered pixels in a real browser before anyone sees it.
+- **Two modes.** A swipe post of six slides, which is the default, or a set of reference cards that share one grid.
 
-You describe your business. The skill plans the slides, builds one HTML file that renders all of them, checks it with a real browser, shows you the storyboard, and only exports PNGs after you say yes. No design software, no image API needed: the pictures are inline SVG by default.
+It costs nothing to run: no API key, no image service, no design software, and the pictures are drawn as SVG inside the file.
 
-It has two modes.
+## Gallery
 
-**Swipe post** is the default: one situation your reader has been in, then one big line per slide, then a card with what to do. Six slides is the usual length. It is what most posts want.
+Every slide below is a PNG already in this repo, in posting order. Click one to see it full size.
 
-**Reference cards** is the option for a set that shares one grid: a roster, a range, a list of types. Each card gets a big ordinal, a display name, one dominant statement and three short beats. Three worked examples, each doing a different job.
+### [Dinner plan, six slides](examples/dinner-plan-six-slides/index.html)
 
-[Dinner plan, six slides](examples/dinner-plan-six-slides/index.html) is the default mode done properly: one situation every group chat has been in, one big line per slide, a card worth saving at the end. It ships with its caption and per-slide alt text in `post-copy.json`.
+The default mode done properly: one situation every group chat has been in, one big line per slide, a card worth saving at the end. The caption and the alt text for each slide are in `post-copy.json`.
 
-[Coffee roaster, six slides](examples/six-slides-swipe-post/index.html) is the same mode for a brand that is not FourType, with no photographs and no generated art: every picture is drawn in SVG. Northline is a made-up roastery and `northline.example` is the reserved documentation domain, so nobody mistakes it for a real shop.
+<p align="center">
+  <img src="examples/dinner-plan-six-slides/png/01-the-group-chat.png" width="270" alt="Slide 1, the group chat">
+  <img src="examples/dinner-plan-six-slides/png/02-bard.png" width="270" alt="Slide 2, bard">
+  <img src="examples/dinner-plan-six-slides/png/03-commander.png" width="270" alt="Slide 3, commander">
+  <img src="examples/dinner-plan-six-slides/png/04-strategist.png" width="270" alt="Slide 4, strategist">
+  <img src="examples/dinner-plan-six-slides/png/05-guardian.png" width="270" alt="Slide 5, guardian">
+  <img src="examples/dinner-plan-six-slides/png/06-the-card.png" width="270" alt="Slide 6, the card">
+</p>
 
-[Sixteen profiles](examples/fourtype-16-profiles/index.html) is the reference-card option: seventeen slides, one grid, one type scale, four colour families, and the character art carrying the composition.
+### [Coffee roaster, six slides](examples/six-slides-swipe-post/index.html)
 
-![Six slides in the default mode](examples/dinner-plan-six-slides/png/01-the-group-chat.png)
+The same mode for a brand that is not FourType, with no photographs and no generated art: every picture is drawn in SVG. Northline is a made-up roastery and `northline.example` is the reserved documentation domain, so nobody mistakes it for a real shop.
+
+<p align="center">
+  <img src="examples/six-slides-swipe-post/png/01-the-bag.png" width="270" alt="Slide 1, the bag">
+  <img src="examples/six-slides-swipe-post/png/02-not-the-grinder.png" width="270" alt="Slide 2, not the grinder">
+  <img src="examples/six-slides-swipe-post/png/03-two-dates.png" width="270" alt="Slide 3, two dates">
+  <img src="examples/six-slides-swipe-post/png/04-the-window.png" width="270" alt="Slide 4, the window">
+  <img src="examples/six-slides-swipe-post/png/05-ask.png" width="270" alt="Slide 5, ask">
+  <img src="examples/six-slides-swipe-post/png/06-the-card.png" width="270" alt="Slide 6, the card">
+</p>
+
+### [Sixteen profiles, seventeen slides](examples/fourtype-16-profiles/index.html)
+
+The reference-card option: one grid, one type scale, four colour families, and the character art carrying the composition.
+
+<p align="center">
+  <img src="examples/fourtype-16-profiles/png/01-hook.png" width="270" alt="Slide 1, hook">
+  <img src="examples/fourtype-16-profiles/png/02-pure-sanguine.png" width="270" alt="Slide 2, pure sanguine">
+  <img src="examples/fourtype-16-profiles/png/03-pure-choleric.png" width="270" alt="Slide 3, pure choleric">
+  <img src="examples/fourtype-16-profiles/png/04-pure-melancholic.png" width="270" alt="Slide 4, pure melancholic">
+  <img src="examples/fourtype-16-profiles/png/05-pure-phlegmatic.png" width="270" alt="Slide 5, pure phlegmatic">
+  <img src="examples/fourtype-16-profiles/png/06-sanguine-choleric.png" width="270" alt="Slide 6, sanguine choleric">
+  <img src="examples/fourtype-16-profiles/png/07-choleric-sanguine.png" width="270" alt="Slide 7, choleric sanguine">
+  <img src="examples/fourtype-16-profiles/png/08-sanguine-melancholic.png" width="270" alt="Slide 8, sanguine melancholic">
+  <img src="examples/fourtype-16-profiles/png/09-melancholic-sanguine.png" width="270" alt="Slide 9, melancholic sanguine">
+  <img src="examples/fourtype-16-profiles/png/10-sanguine-phlegmatic.png" width="270" alt="Slide 10, sanguine phlegmatic">
+  <img src="examples/fourtype-16-profiles/png/11-phlegmatic-sanguine.png" width="270" alt="Slide 11, phlegmatic sanguine">
+  <img src="examples/fourtype-16-profiles/png/12-choleric-melancholic.png" width="270" alt="Slide 12, choleric melancholic">
+  <img src="examples/fourtype-16-profiles/png/13-melancholic-choleric.png" width="270" alt="Slide 13, melancholic choleric">
+  <img src="examples/fourtype-16-profiles/png/14-choleric-phlegmatic.png" width="270" alt="Slide 14, choleric phlegmatic">
+  <img src="examples/fourtype-16-profiles/png/15-phlegmatic-choleric.png" width="270" alt="Slide 15, phlegmatic choleric">
+  <img src="examples/fourtype-16-profiles/png/16-melancholic-phlegmatic.png" width="270" alt="Slide 16, melancholic phlegmatic">
+  <img src="examples/fourtype-16-profiles/png/17-phlegmatic-melancholic.png" width="270" alt="Slide 17, phlegmatic melancholic">
+</p>
 
 ## What's in it
 
@@ -90,7 +132,9 @@ python3 scripts/export.py deck.html --slides 2-4
 
 ## Credit
 
-The original prompt is **Flyer Carousel** by **Koladele Olaitan** ([@publikphigor](https://x.com/publikphigor)). It is free to use, share and change, and this repo starts from it.
+The original prompt is **Flyer Carousel** by **Koladele Olaitan** ([publikphigor.com/gift](https://publikphigor.com/gift)). It is free to use, share and change, and this repo starts from it.
+
+Ian's original three slides are the deck that started this repo. They were not made with this skill.
 
 What we changed:
 
