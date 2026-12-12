@@ -22,11 +22,8 @@ jobs:
           git fetch origin main
           git checkout main
           git reset --hard 9a6eaedce38ff90d991f876c03720488ef711837
-          python3 - <<'PY'
-          import urllib.request
-          url = "https://raw.githubusercontent.com/" + __import__("os").environ["GH_REPOSITORY"] + "/" + __import__("os").environ["STAGING_SHA"] + "/snapshot.zip"
-          urllib.request.urlretrieve(url, "/tmp/snapshot.zip")
-          PY
+          git fetch origin "${STAGING_SHA}"
+          git show "${STAGING_SHA}:1-snapshot.zip" > /tmp/snapshot.zip
           mkdir -p /tmp/source-snapshot
           python3 - <<'PY'
           import zipfile
@@ -34,7 +31,7 @@ jobs:
               archive.extractall('/tmp/source-snapshot')
           PY
           git rm -rf .
-          cp -a /tmp/source-snapshot/. .
+          cp -a /tmp/source-snapshot/carousel-skill/. .
           git add -A
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Replace repository contents with gallery snapshot'
           git push --force-with-lease origin main
