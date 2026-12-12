@@ -1,0 +1,30 @@
+{
+  "caption": "The same plan can get stuck for four different reasons. Try offering two times, then ask who can't make either. These are examples, not boxes.",
+  "quiz_url": "https://www.fourtype.com/quiz",
+  "slides": [
+    {
+      "file": "png/01-the-group-chat.png",
+      "alt_text": "Four coloured messages land in the same group chat."
+    },
+    {
+      "file": "png/02-bard.png",
+      "alt_text": "A new idea sparks above a picnic basket."
+    },
+    {
+      "file": "png/03-commander.png",
+      "alt_text": "A bold check marks one option in a poll."
+    },
+    {
+      "file": "png/04-strategist.png",
+      "alt_text": "One day has sunshine and the other has rain."
+    },
+    {
+      "file": "png/05-guardian.png",
+      "alt_text": "Two messages overlap, leaving room for another voice."
+    },
+    {
+      "file": "png/06-the-card.png",
+      "alt_text": "Two possible times appear above an open invitation to say neither works."
+    }
+  ]
+}

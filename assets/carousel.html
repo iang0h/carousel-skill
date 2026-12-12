@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carousel template: swipe post</title>
+<style>
+@font-face{font-family:"Archivo Black";src:url(assets/fonts/ArchivoBlack-400.woff2) format("woff2");font-weight:400;font-display:block}
+@font-face{font-family:"Inter";src:url(assets/fonts/Inter-var.woff2) format("woff2");font-weight:100 900;font-display:block}
+:root{--s:.3}
+*{box-sizing:border-box}
+body{margin:0;padding:36px 36px 96px;background:#eceded;color:#111;font-family:Inter,system-ui,sans-serif}
+h1{font-family:"Archivo Black",Inter,sans-serif;font-size:22px;margin:0 0 10px}
+.note{max-width:74ch;margin:0 0 22px;font-size:15px;line-height:1.55;color:#333}
+.bar{margin:0 0 28px}
+.bar button{font:600 14px/1 Inter,sans-serif;padding:13px 18px;border:0;background:#17120e;color:#fff;cursor:pointer}
+.board{display:flex;flex-wrap:wrap;gap:22px}
+.cell{width:calc(1080px * var(--s));height:calc(1350px * var(--s));position:relative;overflow:hidden;margin:0}
+.cell .slide{transform:scale(var(--s));transform-origin:0 0}
+.cap{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#555;margin-top:8px}
+#out{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
+#out img{width:216px;height:270px;display:block}
+
+/* ---------- the slide: one scene, one line, one card ---------- */
+.slide{width:1080px;height:1350px;position:relative;overflow:hidden;
+       background:var(--ground);color:var(--ink);font-family:Inter,sans-serif}
+.slide h2,.slide p,.slide div,.slide figure{margin:0;padding:0}
+.kick,.idx{position:absolute;top:84px;font:600 15px/1 Inter,sans-serif;letter-spacing:.24em;
+           text-transform:uppercase;color:var(--mute);white-space:nowrap}
+.kick{left:84px}
+.idx{right:84px}
+.line{position:absolute;left:84px;top:250px;width:820px;font-family:"Archivo Black",Inter,sans-serif;
+      font-weight:400;font-size:100px;line-height:.98;letter-spacing:-.028em;text-wrap:balance}
+.line.sm{font-size:76px;top:300px}
+.sub{position:absolute;left:84px;top:930px;width:520px;font-weight:600;font-size:32px;
+     line-height:1.3;letter-spacing:-.01em}
+.art{position:absolute;right:-80px;bottom:88px;width:500px;height:500px}
+.art svg{width:100%;height:100%;display:block}
+.foot{position:absolute;left:84px;right:84px;bottom:68px;display:flex;justify-content:space-between;
+      font:600 14px/1 Inter,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+
+html.export,html.export body{margin:0;padding:0;background:#fff;overflow:hidden}
+html.export h1,html.export .note,html.export .bar,html.export .cap,html.export #out{display:none}
+html.export .board{display:block;gap:0}
+html.export .cell{display:none}
+html.export .cell.active{display:block;width:1080px;height:1350px}
+html.export .cell.active .slide{transform:none}
+</style>
+</head>
+<body>
+<h1>Carousel template: swipe post</h1>
+<p class="note">Six slides: a scene a reader has been in, one line per slide, a card at the end. Replace the words, keep the grid. Every picture is inline SVG, so this file needs no images and no internet to render. Run scripts/check.py on it before you show anyone.</p>
+<div class="bar"><button id="all">Export all slides as PNG</button></div>
+<div class="board">
+      <figure class="cell">
+        <div class="slide" data-name="01-the-bag" style="--ground:#2A1A12;--ink:#FFF3E0;--mute:#948679">
+          <div class="kick" data-role="chrome">Northline Coffee</div>
+          <div class="idx" data-role="chrome">01 / 06</div>
+          <h2 class="line " data-role="copy">You spent RM 60 on coffee that tastes like cardboard.</h2>
+          <p class="sub" data-role="copy">It happened on a Tuesday, and the bag was two months old.</p>
+          <div class="art" aria-hidden="true"><svg viewBox="0 0 620 620" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="150" y="120" width="320" height="420" fill="#FFF3E0"/>
+  <rect x="150" y="120" width="320" height="52" fill="#E4501E"/>
+  <circle cx="310" cy="350" r="118" fill="#E4501E"/>
+  <circle cx="310" cy="350" r="118" stroke="#FFF3E0" stroke-width="14"/>
+  <path d="M310 350 L310 268" stroke="#FFF3E0" stroke-width="16" stroke-linecap="square"/>
+  <path d="M310 350 L368 386" stroke="#FFF3E0" stroke-width="16" stroke-linecap="square"/>
+  <circle cx="310" cy="350" r="12" fill="#FFF3E0"/>
+</svg></div>
+          <div class="foot" data-role="chrome"><span>Northline</span><span>northline.example</span><span>Swipe &rarr;</span></div>
+        </div>
+        <figcaption class="cap">01 &middot; 01-the-bag</figcaption>
+      </figure>
+      <figure class="cell">
+        <div class="slide" data-name="02-not-the-grinder" style="--ground:#E4501E;--ink:#17120E;--mute:#21150f">
+          <div class="kick" data-role="chrome">01 / The wrong suspect</div>
+          <div class="idx" data-role="chrome">02 / 06</div>
+          <h2 class="line " data-role="copy">It was not your grinder. It was the date on the bag.</h2>
+          
+          <div class="art" aria-hidden="true"><svg viewBox="0 0 620 620" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="310" cy="310" r="230" stroke="#17120E" stroke-width="18"/>
+  <path d="M310 80 A230 230 0 0 1 540 310 L310 310 Z" fill="#F6C08A"/>
+  <circle cx="310" cy="310" r="150" fill="#17120E"/>
+  <path d="M310 310 L310 200" stroke="#F6C08A" stroke-width="20" stroke-linecap="square"/>
+  <path d="M310 310 L400 350" stroke="#F6C08A" stroke-width="20" stroke-linecap="square"/>
+</svg></div>
+          <div class="foot" data-role="chrome"><span>Northline</span><span>northline.example</span><span>Swipe &rarr;</span></div>
+        </div>
+        <figcaption class="cap">02 &middot; 02-not-the-grinder</figcaption>
+      </figure>
+      <figure class="cell">
+        <div class="slide" data-name="03-two-dates" style="--ground:#FFC94A;--ink:#17120E;--mute:#6b5424">
+          <div class="kick" data-role="chrome">02 / Two dates</div>
+          <div class="idx" data-role="chrome">03 / 06</div>
+          <h2 class="line " data-role="copy">Best before is a shelf life. Roast date is a clock.</h2>
+          
+          <div class="art" aria-hidden="true"><svg viewBox="0 0 620 620" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="90" y="150" width="440" height="360" fill="#FFF3E0"/>
+  <path d="M90 240 H530" stroke="#17120E" stroke-width="14"/>
+  <path d="M90 320 H530" stroke="#17120E" stroke-width="14"/>
+  <path d="M90 400 H530" stroke="#17120E" stroke-width="14"/>
+  <path d="M180 150 V510" stroke="#17120E" stroke-width="14"/>
+  <path d="M270 150 V510" stroke="#17120E" stroke-width="14"/>
+  <path d="M360 150 V510" stroke="#17120E" stroke-width="14"/>
+  <path d="M450 150 V510" stroke="#17120E" stroke-width="14"/>
+  <rect x="90" y="150" width="440" height="360" stroke="#17120E" stroke-width="14"/>
+  <path d="M120 480 L500 190" stroke="#17120E" stroke-width="22"/>
+</svg></div>
+          <div class="foot" data-role="chrome"><span>Northline</span><span>northline.example</span><span>Swipe &rarr;</span></div>
+        </div>
+        <figcaption class="cap">03 &middot; 03-two-dates</figcaption>
+      </figure>
+      <figure class="cell">
+        <div class="slide" data-name="04-the-window" style="--ground:#0F5C4A;--ink:#FFF3E0;--mute:#becab7">
+          <div class="kick" data-role="chrome">03 / The window</div>
+          <div class="idx" data-role="chrome">04 / 06</div>
+          <h2 class="line " data-role="copy">Days four to fourteen. That is when it opens up.</h2>
+          <p class="sub" data-role="copy">Before that it is resting. After that it is just quieter.</p>
+          <div class="art" aria-hidden="true"><svg viewBox="0 0 620 620" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="70" y="250" width="480" height="120" fill="#0A4438"/>
+  <rect x="70" y="250" width="150" height="120" fill="#FFF3E0" opacity=".45"/>
+  <rect x="220" y="250" width="230" height="120" fill="#FFF3E0"/>
+  <circle cx="220" cy="310" r="16" fill="#0A4438"/>
+  <circle cx="450" cy="310" r="16" fill="#0A4438"/>
+  <path d="M70 190 H550" stroke="#FFF3E0" stroke-width="10"/>
+  <path d="M70 430 H550" stroke="#FFF3E0" stroke-width="10"/>
+</svg></div>
+          <div class="foot" data-role="chrome"><span>Northline</span><span>northline.example</span><span>Swipe &rarr;</span></div>
+        </div>
+        <figcaption class="cap">04 &middot; 04-the-window</figcaption>
+      </figure>
+      <figure class="cell">
+        <div class="slide" data-name="05-ask" style="--ground:#F2A03D;--ink:#17120E;--mute:#593d1c">
+          <div class="kick" data-role="chrome">04 / The ask</div>
+          <div class="idx" data-role="chrome">05 / 06</div>
+          <h2 class="line sm" data-role="copy">Ask the roaster when it was roasted. If they cannot say, walk.</h2>
+          
+          <div class="art" aria-hidden="true"><svg viewBox="0 0 620 620" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="150" y="120" width="320" height="420" fill="#17120E"/>
+  <rect x="150" y="120" width="320" height="52" fill="#FFF3E0"/>
+  <circle cx="310" cy="350" r="118" fill="#FFF3E0"/>
+  <circle cx="310" cy="350" r="118" stroke="#17120E" stroke-width="14"/>
+  <path d="M310 350 L310 268" stroke="#17120E" stroke-width="16" stroke-linecap="square"/>
+  <path d="M310 350 L368 386" stroke="#17120E" stroke-width="16" stroke-linecap="square"/>
+  <circle cx="310" cy="350" r="12" fill="#17120E"/>
+</svg></div>
+          <div class="foot" data-role="chrome"><span>Northline</span><span>northline.example</span><span>Swipe &rarr;</span></div>
+        </div>
+        <figcaption class="cap">05 &middot; 05-ask</figcaption>
+      </figure>
+      <figure class="cell">
+        <div class="slide" data-name="06-the-card" style="--ground:#C1371B;--ink:#FFF3E0;--mute:#fcead6">
+          <div class="kick" data-role="chrome">Northline Coffee</div>
+          <div class="idx" data-role="chrome">06 / 06</div>
+          <h2 class="line sm" data-role="copy">Roasted Tuesday. At your door Thursday.</h2>
+          <p class="sub" data-role="copy">Two hundred grams, whole bean or ground, from RM 38. northline.example</p>
+          <div class="art" aria-hidden="true"><svg viewBox="0 0 620 620" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M150 250 H450 V400 A150 150 0 0 1 150 400 Z" fill="#8F2611"/>
+  <path d="M450 290 H500 A60 60 0 0 1 500 410 H450" stroke="#8F2611" stroke-width="26"/>
+  <rect x="120" y="520" width="360" height="26" fill="#FFF3E0"/>
+  <path d="M230 190 C230 150 270 150 270 110" stroke="#FFF3E0" stroke-width="16" stroke-linecap="round"/>
+  <path d="M320 190 C320 150 360 150 360 110" stroke="#FFF3E0" stroke-width="16" stroke-linecap="round"/>
+</svg></div>
+          <div class="foot" data-role="chrome"><span>Northline</span><span>northline.example</span><span>Swipe &rarr;</span></div>
+        </div>
+        <figcaption class="cap">06 &middot; 06-the-card</figcaption>
+      </figure>
+</div>
+<div id="out"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script>
+function exportSlide(slide,i){
+  const holder=document.createElement('div');
+  holder.style.cssText='position:fixed;left:-20000px;top:0;width:1080px;height:1350px;';
+  const copy=slide.cloneNode(true);copy.style.transform='none';holder.appendChild(copy);
+  document.body.appendChild(holder);
+  return document.fonts.ready.then(()=>html2canvas(copy,{width:1080,height:1350,scale:1,backgroundColor:null,useCORS:true}))
+    .then(canvas=>{holder.remove();const url=canvas.toDataURL('image/png');
+      const name=String(i+1).padStart(2,'0')+'-'+(slide.dataset.name||'slide')+'.png';
+      const box=document.createElement('div');
+      box.innerHTML='<img alt="'+name+'" src="'+url+'"><div class="cap">'+name+'</div>';
+      document.getElementById('out').appendChild(box);
+      try{const a=document.createElement('a');a.href=url;a.download=name;a.click();}catch(e){}});
+}
+document.addEventListener('DOMContentLoaded',()=>{
+  const p=new URLSearchParams(location.search);
+  if(p.get('export')==='1'){
+    document.documentElement.classList.add('export');
+    const n=parseInt(p.get('slide')||'1',10);
+    const cells=[...document.querySelectorAll('.cell')];const cell=cells[n-1];
+    if(cell)cell.classList.add('active');
+    document.fonts.ready.then(()=>{document.documentElement.dataset.ready='1';});
+    return;
+  }
+  const all=document.getElementById('all');
+  all&&all.addEventListener('click',async e=>{
+    const b=e.currentTarget;b.disabled=true;b.textContent='Exporting...';
+    document.getElementById('out').innerHTML='';
+    const s=[...document.querySelectorAll('.slide')];
+    for(let i=0;i<s.length;i++)await exportSlide(s[i],i);
+    b.disabled=false;b.textContent='Export all slides as PNG';
+  });
+});
+</script>
+</body>
+</html>

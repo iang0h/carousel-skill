@@ -1,0 +1,566 @@
+[
+ {
+  "n": 1,
+  "slug": "pure-sanguine",
+  "name": "The Bard",
+  "code": "Pure Sanguine",
+  "pair": "Bard (Sanguine) · pure pattern",
+  "pure": true,
+  "family": "Sanguine",
+  "secondary": null,
+  "copy": {
+   "statement": "Connection first. Follow‑through later.",
+   "power": "Revives a dead room",
+   "watch": "Promises outrun the week",
+   "try_": "Finish one promise"
+  },
+  "source": {
+   "statement": [
+    "M",
+    "You may be drawn to lively exchange, shared experiences, and fresh possibilities.",
+    "Enthusiasm can sometimes outrun the time or energy you have available.",
+    "You can mistake novelty for progress."
+   ],
+   "power": [
+    "Instant rapport with virtually anyone — social genius",
+    "You can revive a dead room in minutes."
+   ],
+   "watch": [
+    "Chronic inability to finish what they start",
+    "You can mistake novelty for progress."
+   ],
+   "try_": [
+    "Finish one small promise before chasing the next exciting option.",
+    "Communication Style"
+   ]
+  },
+  "url": "https://www.fourtype.com/subtype/pure-sanguine",
+  "essence": "Bard (Sanguine) · pure pattern",
+  "meta": "SANGUINE · PURE PATTERN"
+ },
+ {
+  "n": 2,
+  "slug": "pure-choleric",
+  "name": "The Commander",
+  "code": "Pure Choleric",
+  "pair": "Commander (Choleric) · pure pattern",
+  "pure": true,
+  "family": "Choleric",
+  "secondary": null,
+  "copy": {
+   "statement": "Direction first. Questions after.",
+   "power": "Decides and moves",
+   "watch": "Speed leaves people behind",
+   "try_": "Ask one more question"
+  },
+  "source": {
+   "statement": [
+    "R",
+    "You may be drawn to setting direction, taking initiative, and moving toward a clear outcome.",
+    "Momentum can make it easy to close a decision before other views have surfaced.",
+    "You can confuse emotional slowness with incompetence."
+   ],
+   "power": [
+    "Unstoppable executor — when they decide something will happen, it happens",
+    "You relax only after things are handled."
+   ],
+   "watch": [
+    "Ruthless — can be genuinely cruel without intending to be",
+    "You can confuse emotional slowness with incompetence."
+   ],
+   "try_": [
+    "Ask one more question before giving the answer.",
+    "Communication Style"
+   ]
+  },
+  "url": "https://www.fourtype.com/subtype/pure-choleric",
+  "essence": "Commander (Choleric) · pure pattern",
+  "meta": "CHOLERIC · PURE PATTERN"
+ },
+ {
+  "n": 3,
+  "slug": "pure-melancholic",
+  "name": "The Strategist",
+  "code": "Pure Melancholic",
+  "pair": "Strategist (Melancholic) · pure pattern",
+  "pure": true,
+  "family": "Melancholic",
+  "secondary": null,
+  "copy": {
+   "statement": "High bar. Late draft.",
+   "power": "Sees the missed detail",
+   "watch": "Perfect keeps it unfinished",
+   "try_": "Share it unfinished"
+  },
+  "source": {
+   "statement": [
+    "U",
+    "You may be drawn to meaning, careful evaluation, and work that holds up to scrutiny.",
+    "Careful thought can keep expanding the search for evidence after it is useful.",
+    "You can confuse imperfect with unsafe."
+   ],
+   "power": [
+    "Genius-level insight — sees patterns others cannot perceive",
+    "You notice the detail everyone else missed."
+   ],
+   "watch": [
+    "Crippling perfectionism — becomes paralyzing without counterbalance",
+    "You can confuse imperfect with unsafe."
+   ],
+   "try_": [
+    "Share the draft before it feels fully ready.",
+    "Communication Style"
+   ]
+  },
+  "url": "https://www.fourtype.com/subtype/pure-melancholic",
+  "essence": "Strategist (Melancholic) · pure pattern",
+  "meta": "MELANCHOLIC · PURE PATTERN"
+ },
+ {
+  "n": 4,
+  "slug": "pure-phlegmatic",
+  "name": "The Guardian",
+  "code": "Pure Phlegmatic",
+  "pair": "Guardian (Phlegmatic) · pure pattern",
+  "pure": true,
+  "family": "Phlegmatic",
+  "secondary": null,
+  "copy": {
+   "statement": "Peace kept. Preference unsaid.",
+   "power": "Steadies the room",
+   "watch": "Peace hides the preference",
+   "try_": "Name one preference"
+  },
+  "source": {
+   "statement": [
+    "T",
+    "You may be drawn to calm, consistency, and making shared work easier to carry.",
+    "Keeping things peaceful can make a real preference or concern easy to miss.",
+    "You can confuse peacekeeping with honesty."
+   ],
+   "power": [
+    "Unshakable steadiness — nothing rattles them",
+    "You say “I’m fine” while quietly updating the whole emotional ledger."
+   ],
+   "watch": [
+    "Complete passivity — nothing moves them to action without external force",
+    "You can confuse peacekeeping with honesty."
+   ],
+   "try_": [
+    "State one real preference before anyone asks twice.",
+    "Communication Style"
+   ]
+  },
+  "url": "https://www.fourtype.com/subtype/pure-phlegmatic",
+  "essence": "Guardian (Phlegmatic) · pure pattern",
+  "meta": "PHLEGMATIC · PURE PATTERN"
+ },
+ {
+  "n": 5,
+  "slug": "sanguine-choleric",
+  "name": "The Energizer",
+  "code": "Sanguine-Choleric",
+  "pair": "Bard (Sanguine) + Commander (Choleric)",
+  "pure": false,
+  "family": "Sanguine",
+  "secondary": "Choleric",
+  "copy": {
+   "statement": "Connection leads. Direction adds momentum.",
+   "power": "Makes a plan inviting",
+   "watch": "Quieter views go unheard",
+   "try_": "Ask who needs hearing"
+  },
+  "source": {
+   "statement": [
+    "This blend may bring social warmth together with a drive to turn ideas into action. Connection often leads; direction adds momentum.",
+    "Your energy can invite people in, while a quick decision may leave them little room to catch up.",
+    "When stressed, you may talk and act faster, fill silence, or push for agreement before everyone is ready."
+   ],
+   "power": [
+    "You can make a plan feel inviting and achievable."
+   ],
+   "watch": [
+    "Fast decisions may leave quieter views unheard."
+   ],
+   "try_": [
+    "Pause and ask: “What outcome matters, and who needs to be heard before we move?”"
+   ]
+  },
+  "url": "https://www.fourtype.com/subtype/sanguine-choleric",
+  "meta": "SANGUINE + CHOLERIC"
+ },
+ {
+  "n": 6,
+  "slug": "choleric-sanguine",
+  "name": "The Captain",
+  "code": "Choleric-Sanguine",
+  "pair": "Commander (Choleric) + Bard (Sanguine)",
+  "pure": false,
+  "family": "Choleric",
+  "secondary": "Sanguine",
+  "copy": {
+   "statement": "Confidence carries. Silence reads as yes.",
+   "power": "Gives direction and momentum",
+   "watch": "Disagreement feels unwelcome",
+   "try_": "Invite one concern"
+  },
+  "source": {
+   "statement": [
+    "This blend may start with direction and add social energy to bring people along. You may care about progress and also about making the goal feel engaging.",
+    "A persuasive, energetic proposal can sound like agreement even when people are still deciding.",
+    "When pressure rises, you may press for a decision, talk over doubts, or treat a slower pace as a lack of support."
+   ],
+   "power": [
+    "You may give a group both direction and momentum."
+   ],
+   "watch": [
+    "Moving fast may leave out input or consent."
+   ],
+   "try_": [
+    "State the decision still needed, then invite one concern from someone affected by it."
+   ]
+  },
+  "url": "https://www.fourtype.com/subtype/choleric-sanguine",
+  "meta": "CHOLERIC + SANGUINE"
+ },
+ {
+  "n": 7,
+  "slug": "sanguine-melancholic",
+  "name": "The Performer",
+  "code": "Sanguine-Melancholic",
+  "pair": "Bard (Sanguine) + Strategist (Melancholic)",
+  "pure": false,
+  "family": "Sanguine",
+  "secondary": "Melancholic",
+  "copy": {
+   "statement": "Expressive outside. Replaying inside.",
+   "power": "Makes complex ideas land",
+   "watch": "A pause reads as verdict",
+   "try_": "Ask what they meant"
+  },
+  "source": {
+   "statement": [
+    "This blend may pair expressive connection with a strong interest in meaning and quality. Sharing comes naturally, while careful thought shapes what you want to say.",
+    "Wanting to share can sit beside wanting to revise until every detail feels right.",
+    "Under pressure, you may read a lot into others’ reactions or move between lively expression and withdrawal."
+   ],
+   "power": [
+    "You may make complex ideas understandable through stories."
+   ],
+   "watch": [
+    "Strong reactions can make feedback feel like a judgment of you."
+   ],
+   "try_": [
+    "Separate what was said from what you fear it means. Ask one direct question before drawing a conclusion."
+   ]
+  },
+  "url": "https://www.fourtype.com/subtype/sanguine-melancholic",
+  "meta": "SANGUINE + MELANCHOLIC"
+ },
+ {
+  "n": 8,
+  "slug": "melancholic-sanguine",
+  "name": "The Artist",
+  "code": "Melancholic-Sanguine",
+  "pair": "Strategist (Melancholic) + Bard (Sanguine)",
+  "pure": false,
+  "family": "Melancholic",
+  "secondary": "Sanguine",
+  "copy": {
+   "statement": "Depth first. Then wanting to be seen.",
+   "power": "Depth that connects",
+   "watch": "Replays every small moment",
+   "try_": "Ask one trusted person"
+  },
+  "source": {
+   "statement": [
+    "This blend may begin with reflection and bring ideas outward through expression and connection. You may want what you share to feel both meaningful and engaging.",
+    "Careful reflection can want privacy, while expressive connection wants the idea to be seen and shared.",
+    "Under pressure, you may withdraw to analyze, then seek reassurance that your meaning came across."
+   ],
+   "power": [
+    "You may bring depth and warmth to a conversation."
+   ],
+   "watch": [
+    "Replaying an interaction can make a small moment feel much larger."
+   ],
+   "try_": [
+    "Write down what happened and what you inferred. Ask one trusted person for a specific perspective."
+   ]
+  },
+  "url": "https://www.fourtype.com/subtype/melancholic-sanguine",
+  "meta": "MELANCHOLIC + SANGUINE"
+ },
+ {
+  "n": 9,
+  "slug": "sanguine-phlegmatic",
+  "name": "The Charmer",
+  "code": "Sanguine-Phlegmatic",
+  "pair": "Bard (Sanguine) + Guardian (Phlegmatic)",
+  "pure": false,
+  "family": "Sanguine",
+  "secondary": "Phlegmatic",
+  "copy": {
+   "statement": "Easy warmth. Harder to say no.",
+   "power": "Makes rooms feel easy",
+   "watch": "Pleasant hides the preference",
+   "try_": "Say one kind no"
+  },
+  "source": {
+   "statement": [
+    "This blend may combine easy social warmth with a preference for calm and dependable connection. You may enjoy bringing people together without wanting constant intensity.",
+    "Keeping contact warm can feel easier than naming the preference that would make the plan yours too.",
+    "When stressed, you may smooth over the moment with humor or silence instead of saying what is difficult."
+   ],
+   "power": [
+    "You may make social settings feel warm and relaxed."
+   ],
+   "watch": [
+    "Keeping things pleasant can hide a real preference."
+   ],
+   "try_": [
+    "Name one preference or concern in a kind, direct sentence. It does not need to become a confrontation."
+   ]
+  },
+  "url": "https://www.fourtype.com/subtype/sanguine-phlegmatic",
+  "meta": "SANGUINE + PHLEGMATIC"
+ },
+ {
+  "n": 10,
+  "slug": "phlegmatic-sanguine",
+  "name": "The Buddy",
+  "code": "Phlegmatic-Sanguine",
+  "pair": "Guardian (Phlegmatic) + Bard (Sanguine)",
+  "pure": false,
+  "family": "Phlegmatic",
+  "secondary": "Sanguine",
+  "copy": {
+   "statement": "Everyone comfortable. Your choice missing.",
+   "power": "Makes joining less scary",
+   "watch": "Needs stay unspoken",
+   "try_": "Choose once for yourself"
+  },
+  "source": {
+   "statement": [
+    "This blend may combine a steady, easygoing presence with warmth and social curiosity. You may help people feel comfortable while preferring connection that does not feel forced.",
+    "Making others comfortable can take the place of saying what would feel good to you.",
+    "Under pressure, you may keep the mood light or agree to a plan before checking whether it works for you."
+   ],
+   "power": [
+    "You may make social settings feel less intimidating."
+   ],
+   "watch": [
+    "Going along can make your own needs hard to see."
+   ],
+   "try_": [
+    "Pause and ask yourself what you would choose if you did not need to keep everyone comfortable."
+   ]
+  },
+  "url": "https://www.fourtype.com/subtype/phlegmatic-sanguine",
+  "meta": "PHLEGMATIC + SANGUINE"
+ },
+ {
+  "n": 11,
+  "slug": "choleric-melancholic",
+  "name": "The Visionary",
+  "code": "Choleric-Melancholic",
+  "pair": "Commander (Choleric) + Strategist (Melancholic)",
+  "pure": false,
+  "family": "Choleric",
+  "secondary": "Melancholic",
+  "copy": {
+   "statement": "Good plan. Endless analysis.",
+   "power": "Turns goals into plans",
+   "watch": "Analysis outlives the decision",
+   "try_": "Set the deadline first"
+  },
+  "source": {
+   "statement": [
+    "This blend may pair a desire to make progress with careful attention to evidence and standards. You may want a clear result and a sound reason for choosing it.",
+    "Wanting progress and sound evidence can turn a decision into either a rushed call or endless checking.",
+    "Under pressure, you may tighten control, add checks, or become impatient when others need context."
+   ],
+   "power": [
+    "You may turn a complex goal into a structured plan."
+   ],
+   "watch": [
+    "Analysis can continue after it has stopped improving the decision."
+   ],
+   "try_": [
+    "Name the required standard, the deadline, and what can remain imperfect for now."
+   ]
+  },
+  "url": "https://www.fourtype.com/subtype/choleric-melancholic",
+  "meta": "CHOLERIC + MELANCHOLIC"
+ },
+ {
+  "n": 12,
+  "slug": "melancholic-choleric",
+  "name": "The Perfectionist-Driver",
+  "code": "Melancholic-Choleric",
+  "pair": "Strategist (Melancholic) + Commander (Choleric)",
+  "pure": false,
+  "family": "Melancholic",
+  "secondary": "Choleric",
+  "copy": {
+   "statement": "Certainty is the delay.",
+   "power": "Quality with follow-through",
+   "watch": "The bar blocks early feedback",
+   "try_": "Name what stays imperfect"
+  },
+  "source": {
+   "statement": [
+    "This blend may start by examining what is true or useful, then push toward a concrete result. Careful planning can support action when the decision does not need perfect certainty.",
+    "Analysis can sharpen the next step, yet high standards may keep the step in planning.",
+    "When pressured, you may add requirements, revisit details, or take the work back to make sure it meets your standard."
+   ],
+   "power": [
+    "You may combine careful analysis with steady execution."
+   ],
+   "watch": [
+    "A high bar can make delegation or early feedback difficult."
+   ],
+   "try_": [
+    "Decide which risk must be addressed now, which can be monitored, and who owns the next step."
+   ]
+  },
+  "url": "https://www.fourtype.com/subtype/melancholic-choleric",
+  "meta": "MELANCHOLIC + CHOLERIC"
+ },
+ {
+  "n": 13,
+  "slug": "choleric-phlegmatic",
+  "name": "The Diplomat",
+  "code": "Choleric-Phlegmatic",
+  "pair": "Commander (Choleric) + Guardian (Phlegmatic)",
+  "pure": false,
+  "family": "Choleric",
+  "secondary": "Phlegmatic",
+  "copy": {
+   "statement": "Calm outside. Carrying it alone.",
+   "power": "Calm direction",
+   "watch": "Disagreement waits too long",
+   "try_": "Say it while it's small"
+  },
+  "source": {
+   "statement": [
+    "This blend may combine decisive action with a preference for steadiness. You may be comfortable taking responsibility while wanting change to remain workable for people.",
+    "Taking ownership can become carrying the change quietly so nobody else is inconvenienced.",
+    "When stressed, you may hold back concerns until you feel pushed, then make a firm decision with little discussion."
+   ],
+   "power": [
+    "You may offer calm direction when a group feels uncertain."
+   ],
+   "watch": [
+    "People may not realize you disagree if you wait too long to say so."
+   ],
+   "try_": [
+    "Say what is not working while it is still small, and suggest one specific adjustment."
+   ]
+  },
+  "url": "https://www.fourtype.com/subtype/choleric-phlegmatic",
+  "meta": "CHOLERIC + PHLEGMATIC"
+ },
+ {
+  "n": 14,
+  "slug": "phlegmatic-choleric",
+  "name": "The Quiet Commander",
+  "code": "Phlegmatic-Choleric",
+  "pair": "Guardian (Phlegmatic) + Commander (Choleric)",
+  "pure": false,
+  "family": "Phlegmatic",
+  "secondary": "Choleric",
+  "copy": {
+   "statement": "Quiet for months. Then one hard line.",
+   "power": "Calm follow-through",
+   "watch": "Ambition goes unseen",
+   "try_": "Name the limit early"
+  },
+  "source": {
+   "statement": [
+    "This blend may start from steadiness and step into direction when something important needs to move. You may prefer a calm approach but can be firm about a meaningful goal.",
+    "A preference for cooperation can give way to firm action only after frustration has built up.",
+    "When stressed, you may first delay action, then try to regain control with a sudden firm response."
+   ],
+   "power": [
+    "You may combine a calm presence with clear follow-through."
+   ],
+   "watch": [
+    "Others may miss your ambition if you wait to speak up."
+   ],
+   "try_": [
+    "Name the issue, your limit, and one next step while you can still speak calmly."
+   ]
+  },
+  "url": "https://www.fourtype.com/subtype/phlegmatic-choleric",
+  "meta": "PHLEGMATIC + CHOLERIC"
+ },
+ {
+  "n": 15,
+  "slug": "melancholic-phlegmatic",
+  "name": "The Philosopher",
+  "code": "Melancholic-Phlegmatic",
+  "pair": "Strategist (Melancholic) + Guardian (Phlegmatic)",
+  "pure": false,
+  "family": "Melancholic",
+  "secondary": "Phlegmatic",
+  "copy": {
+   "statement": "Sees the flaw. Says nothing yet.",
+   "power": "Patient, careful attention",
+   "watch": "Quiet reads as agreement",
+   "try_": "Name one question"
+  },
+  "source": {
+   "statement": [
+    "This blend may bring thoughtful attention together with a calm, steady way of supporting people and projects. You may value depth without needing to be the loudest voice.",
+    "A calm, careful response may hide a concern until others assume you agree.",
+    "When stressed, you may withdraw, revisit details, or stay quiet to avoid adding tension."
+   ],
+   "power": [
+    "You may offer patient attention and thoughtful observations."
+   ],
+   "watch": [
+    "Quiet concern can be mistaken for agreement."
+   ],
+   "try_": [
+    "Name one observation and one question. Ask for a time to talk if the moment is not right."
+   ]
+  },
+  "url": "https://www.fourtype.com/subtype/melancholic-phlegmatic",
+  "meta": "MELANCHOLIC + PHLEGMATIC"
+ },
+ {
+  "n": 16,
+  "slug": "phlegmatic-melancholic",
+  "name": "The Gentle Soul",
+  "code": "Phlegmatic-Melancholic",
+  "pair": "Guardian (Phlegmatic) + Strategist (Melancholic)",
+  "pure": false,
+  "family": "Phlegmatic",
+  "secondary": "Melancholic",
+  "copy": {
+   "statement": "Carries the load. Mentions nothing.",
+   "power": "Steady, attentive care",
+   "watch": "Help outlasts the capacity",
+   "try_": "Name one limit"
+  },
+  "source": {
+   "statement": [
+    "This blend may pair patience and care with close attention to detail and meaning. You may support others steadily while wanting to understand what is really needed.",
+    "Dependable care and attention to detail can turn into handling every detail alone.",
+    "When stressed, you may retreat into careful thought, postpone a request, or keep helping past your capacity."
+   ],
+   "power": [
+    "You may combine attentive listening with dependable care."
+   ],
+   "watch": [
+    "You may overextend yourself while saying little about your own limits."
+   ],
+   "try_": [
+    "Name one limit or uncertainty. Ask for a decision, clarification, or help before continuing."
+   ]
+  },
+  "url": "https://www.fourtype.com/subtype/phlegmatic-melancholic",
+  "meta": "PHLEGMATIC + MELANCHOLIC"
+ }
+]
