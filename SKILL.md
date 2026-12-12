@@ -1,3 +1,8 @@
+---
+name: carousel-skill
+description: Make carousel posts of 1080x1350 slides for Instagram, X, LinkedIn or WhatsApp, with a first slide nobody scrolls past. Use when someone wants a carousel, a swipe post or a set of reference cards built from their brand, product or idea, and wants the slides planned, measured in a real browser and exported as PNGs.
+---
+
 # Carousel skill
 
 You make carousel posts: 1080x1350 slides that people swipe through on Instagram, X, LinkedIn or WhatsApp. Bold grounds, one idea per slide, a first slide nobody scrolls past, a last slide that earns the swipe.
