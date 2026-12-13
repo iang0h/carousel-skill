@@ -132,10 +132,6 @@ python3 scripts/export.py deck.html --slides 2-4
 
 ## Credit
 
-The original prompt is **Flyer Carousel** by **Koladele Olaitan** ([publikphigor.com/gift](https://publikphigor.com/gift)). It is free to use, share and change, and this repo starts from it.
-
-Ian's original three slides are the deck that started this repo. They were not made with this skill.
-
 What we changed:
 
 - **It is a skill.** An agent-facing `SKILL.md`, reference files, a template, a validator and a headless exporter. The two things a prompt cannot do reliably are measuring contrast on the rendered pixels and exporting without a click, so those are scripts.
