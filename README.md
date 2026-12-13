@@ -1,16 +1,10 @@
 # Carousel skill
 
-<p align="center">
-  <img src="examples/dinner-plan-six-slides/png/01-the-group-chat.png" width="270" alt="First slide of a six-slide swipe post: the group chat can't pick a date">
-  <img src="examples/six-slides-swipe-post/png/01-the-bag.png" width="270" alt="First slide for a coffee roaster: you spent RM 60 on coffee that tastes like cardboard">
-  <img src="examples/fourtype-16-profiles/png/01-hook.png" width="270" alt="First slide of a reference-card set: four patterns, sixteen blends">
-</p>
+![FourType’s original cover beside three slides from the group-chat example](assets/carousel-thumbnail.webp)
 
-1080x1350 slides for Instagram, X, LinkedIn or WhatsApp, one idea per slide, and a first slide nobody scrolls past. You describe the brand and the point. The skill writes the copy from the brand's own material, builds one HTML file that renders every slide, and measures the rendered pixels in a real browser before anyone sees it. It shows you the storyboard, and the PNGs come after you approve.
+Give your AI agent a topic and your brand colours. It lays out the post in one HTML file you can edit. Review the slides, then export 1080 × 1350 PNGs for Instagram, X, LinkedIn or WhatsApp.
 
-It has two modes: a swipe post of six slides, which is the default, and a set of reference cards that share one grid.
-
-Running it costs nothing: no API key, no image service, no design software. The pictures are drawn as SVG inside the file.
+Start with a six-slide post or make a set of matching reference cards. The included checker looks for low contrast, tight margins and overlapping text before export. The templates use SVG illustrations, so you can make a post without an image API.
 
 ## Gallery
 
