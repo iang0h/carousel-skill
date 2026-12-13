@@ -1,18 +1,24 @@
 # Carousel skill
 
-- **A carousel, not a slide deck.** 1080x1350 slides for Instagram, X, LinkedIn or WhatsApp, one idea per slide, and a first slide nobody scrolls past.
-- **Copy first, then layout, then a check.** The skill writes the words from the brand's own material, builds one HTML file that renders every slide, and measures the rendered pixels in a real browser before anyone sees it.
-- **Two modes.** A swipe post of six slides, which is the default, or a set of reference cards that share one grid.
+<p align="center">
+  <img src="examples/dinner-plan-six-slides/png/01-the-group-chat.png" width="270" alt="First slide of a six-slide swipe post: the group chat can't pick a date">
+  <img src="examples/six-slides-swipe-post/png/01-the-bag.png" width="270" alt="First slide for a coffee roaster: you spent RM 60 on coffee that tastes like cardboard">
+  <img src="examples/fourtype-16-profiles/png/01-hook.png" width="270" alt="First slide of a reference-card set: four patterns, sixteen blends">
+</p>
 
-It costs nothing to run: no API key, no image service, no design software, and the pictures are drawn as SVG inside the file.
+1080x1350 slides for Instagram, X, LinkedIn or WhatsApp, one idea per slide, and a first slide nobody scrolls past. You describe the brand and the point. The skill writes the copy from the brand's own material, builds one HTML file that renders every slide, and measures the rendered pixels in a real browser before anyone sees it. It shows you the storyboard, and the PNGs come after you approve.
+
+It has two modes: a swipe post of six slides, which is the default, and a set of reference cards that share one grid.
+
+Running it costs nothing: no API key, no image service, no design software. The pictures are drawn as SVG inside the file.
 
 ## Gallery
 
-Every slide below is a PNG already in this repo, in posting order. Click one to see it full size.
+Every slide below is a PNG in this repo, in posting order. Click one for full size.
 
 ### [Dinner plan, six slides](examples/dinner-plan-six-slides/index.html)
 
-The default mode done properly: one situation every group chat has been in, one big line per slide, a card worth saving at the end. The caption and the alt text for each slide are in `post-copy.json`.
+The default mode: one situation every group chat has been in, one big line per slide, and a last card worth saving. The caption and alt text for each slide are in `post-copy.json`.
 
 <p align="center">
   <img src="examples/dinner-plan-six-slides/png/01-the-group-chat.png" width="270" alt="Slide 1, the group chat">
@@ -25,7 +31,7 @@ The default mode done properly: one situation every group chat has been in, one 
 
 ### [Coffee roaster, six slides](examples/six-slides-swipe-post/index.html)
 
-The same mode for a brand that is not FourType, with no photographs and no generated art: every picture is drawn in SVG. Northline is a made-up roastery and `northline.example` is the reserved documentation domain, so nobody mistakes it for a real shop.
+The same mode for a brand other than FourType. Every picture is drawn in SVG, with no photographs and no generated art. Northline is a made-up roastery, and `northline.example` is the reserved documentation domain, so nobody mistakes it for a real shop.
 
 <p align="center">
   <img src="examples/six-slides-swipe-post/png/01-the-bag.png" width="270" alt="Slide 1, the bag">
@@ -38,7 +44,7 @@ The same mode for a brand that is not FourType, with no photographs and no gener
 
 ### [Sixteen profiles, seventeen slides](examples/fourtype-16-profiles/index.html)
 
-The reference-card option: one grid, one type scale, four colour families, and the character art carrying the composition.
+The reference-card option: seventeen cards on one grid and one type scale, in four colour families, with the character art carrying the composition.
 
 <p align="center">
   <img src="examples/fourtype-16-profiles/png/01-hook.png" width="270" alt="Slide 1, hook">
@@ -138,7 +144,7 @@ Ian's original three slides are the deck that started this repo. They were not m
 
 What we changed:
 
-- **It is a skill, not a prompt.** An agent-facing `SKILL.md`, reference files, a template, a validator and a headless exporter. The two things a prompt cannot do reliably are measuring contrast on the rendered pixels and exporting without a click, so those are scripts.
+- **It is a skill.** An agent-facing `SKILL.md`, reference files, a template, a validator and a headless exporter. The two things a prompt cannot do reliably are measuring contrast on the rendered pixels and exporting without a click, so those are scripts.
 - **Two modes, and the short one is the default.** The original assumed one long deck of cards. Most posts are one argument in six slides, so that is what the skill leads with; the card grid is kept for sets that need it.
 - **One big line per slide, in the default mode.** The original's three-part body (power, watch for, try this) is now one line showing the first move, set at display size. The card grid keeps the three beats, but at five words each.
 - **The design system is concrete.** Exact hexes, exact type sizes, exact margins, and one line of reasoning each, so someone with no design vocabulary still gets a good result.
@@ -147,7 +153,7 @@ What we changed:
 - **The characters carry the composition.** Hero scale, cut by the slide edge, with the type on a strict grid beside them.
 - **Drawn SVG by default.** No image API, no referral link. Image generation is described as one option among three, with no provider promoted.
 - **A validator.** `scripts/check.py`, which the original prompt asked an AI to do by eye.
-- **A second mode.** One relatable scene, one big line per slide, a useful last card, as a default; the profile grid kept as the reference-card option. The six-slide dinner-plan example's storyboard, copy and vector art are **Dottie's**, redrawn onto this repo's grid so the validator and exporter cover it too.
+- **The dinner-plan example is Dottie's.** Its storyboard, copy and vector art are hers, redrawn onto this repo's grid so the validator and exporter cover it too.
 
 The ToAPIs referral link in the original is not reproduced here.
 
